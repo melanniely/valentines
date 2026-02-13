@@ -1,0 +1,120 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: pink;
+    overflow-x: hidden;
+}
+
+/* PAGE 1 */
+#question-section {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;   /* keeps No button inside */
+    overflow: hidden;     /* prevents scrolling */
+}
+
+#button-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;  /* keeps runaway inside */
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#yesBtn {
+    background: red;
+    color: white;
+}
+
+#noBtn {
+    background: white;
+    color: red;
+    position: static; /* default so it stays side-by-side */
+    transition: left 0.1s linear, top 0.1s linear;
+}
+
+/* PAGE 2 */
+#yay-section {
+    height: 100vh;
+    font-size: 3rem;
+    font-weight: 400;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 0; /* FIXED */
+}
+
+.image-section {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-wrapper {
+    text-align: center;
+}
+
+.image-section:first-of-type {
+    margin-top: 0;
+    padding-top: 0;
+}
+
+img {
+    display: block;
+    margin: 0 auto;
+}
+
+.scroll-image {
+    width: 220%;                    /* adjust size here */
+    max-width: 500px;              /* prevents huge images */
+    border-radius: 20px;           /* optional cute rounded corners */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2); /* optional aesthetic shadow */
+    object-fit: contain;
+}
+
+.caption {
+    margin-top: 15px;
+    font-size: 2rem;
+    color: #b30059;                /* cute pinkish-purple */
+    font-weight: 600;
+}
+
+#song-section {
+    height: 100vh;
+    background: #ffb6c1;
+    padding-top: 150px;
+    font-size: 2rem;
+}
+
+html, body {
+    height: 100%;
+    overflow: auto; /* prevents scrolling */
+}
+
+#lyrics .verse {
+    opacity: 0;
+    transition: opacity 1.2s ease-in-out;
+    margin: 25px 0;
+    font-size: 1.8rem;
+    color: #b30059;
+    font-weight: 600;
+}
+
+#lyrics .verse.visible {
+    opacity: 1;
+}

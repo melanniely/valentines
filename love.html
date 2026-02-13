@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Yay!</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <div id="yay-section">
+            <h1>YAYYYY! </h1>
+            <p>Scroll down...</p>
+        </div>
+
+        <div class="image-section">
+            <div class="image-wrapper">
+                <img src="images/roses.jpg" class="scroll-image">
+                <p class="caption">You will get some lovely flowers</p>
+            </div>
+        </div>
+
+        <div class="image-section">
+            <div class="image-wrapper">
+                <img src="images/chocolates.jpg" class="scroll-image">
+                <p class="caption">All the chocolates you want..</p>
+            </div>
+        </div>
+
+        <div class="image-section">
+            <div class="image-wrapper">
+                <img src="images/heart.jpg" class="scroll-image">
+                <p class="caption">You will also be given a pizza of my heart :)</p>
+            </div>
+        </div>
+
+        <div id="song-section">
+            <audio id="song" src="audio/thealchemy.mp3"></audio>
+            <button onclick="document.getElementById('song').play()">Play Song</button>
+
+            <div id="lyrics">
+                <p class="verse" data-time="0">Baby i'm the one to beat</p>
+                <p class="verse" data-time="2">Cause the sign on your heart</p>
+                <p class="verse" data-time="4">Said its still reserved for me</p>
+                <p class="verse" data-time="7">Honestly, who are we to fight the alchemy?</p>
+
+                <p class="verse" data-time="12">Hey you, what if I told you we're cool?</p>
+                <p class="verse" data-time="15">That child's play back in school</p>
+                <p class="verse" data-time="18">Is forgiven under my rule</p>
+                <p class="verse" data-time="20">I haven't come around in so long</p>
+                <p class="verse" data-time="24">But i'm making a comeback to where I belong...</p>
+            </div>
+        </div>
+
+        <!-- IMPORTANT: script moved here -->
+        <script src="script.js"></script>
+    </body>
+</html>
